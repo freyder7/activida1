@@ -1,11 +1,9 @@
 @extends('layouts.app')
 
-@section('title', 'Login - Mi Proyecto')
-
-@section('login-active', 'active')
+@section('title', 'Login')
 
 @section('content')
-<div>
-    <p>login page</p>
-</div>
+    <div>
+        <p>Login Page</p>
+    </div>
 @endsection

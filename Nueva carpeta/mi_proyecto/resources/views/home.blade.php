@@ -1,11 +1,9 @@
 @extends('layouts.app')
 
-@section('title', 'Home - Mi Proyecto')
-
-@section('home-active', 'active')
+@section('title', 'Home')
 
 @section('content')
-<div>
-    <p>Home page</p>
-</div>
+    <div>
+        <p>Home Page</p>
+    </div>
 @endsection

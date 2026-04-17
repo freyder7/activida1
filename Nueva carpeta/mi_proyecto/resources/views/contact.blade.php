@@ -1,11 +1,9 @@
 @extends('layouts.app')
 
-@section('title', 'Contacto - Mi Proyecto')
-
-@section('contact-active', 'active')
+@section('title', 'Contact')
 
 @section('content')
-<div>
-    <p>contact page</p>
-</div>
+    <div>
+        <p>Contact Page</p>
+    </div>
 @endsection
