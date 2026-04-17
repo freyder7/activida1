@@ -5,37 +5,7 @@
 @section('contact-active', 'active')
 
 @section('content')
-<div class="row">
-    <div class="col-12">
-        <h1 class="display-4">Contáctanos</h1>
-        <p class="lead">Estamos aquí para ayudarte. Envíanos un mensaje.</p>
-        <hr class="my-4">
-    </div>
-</div>
-<div class="row">
-    <div class="col-md-6">
-        <h3>Información de Contacto</h3>
-        <p><strong>Email:</strong> info@proyecto.com</p>
-        <p><strong>Teléfono:</strong> +1 (555) 123-4567</p>
-        <p><strong>Dirección:</strong> Calle Principal 123, Ciudad</p>
-    </div>
-    <div class="col-md-6">
-        <h3>Envíanos un Mensaje</h3>
-        <form>
-            <div class="mb-3">
-                <label for="name" class="form-label">Nombre</label>
-                <input type="text" class="form-control" id="name" required>
-            </div>
-            <div class="mb-3">
-                <label for="email" class="form-label">Email</label>
-                <input type="email" class="form-control" id="email" required>
-            </div>
-            <div class="mb-3">
-                <label for="message" class="form-label">Mensaje</label>
-                <textarea class="form-control" id="message" rows="4" required></textarea>
-            </div>
-            <button type="submit" class="btn btn-primary">Enviar Mensaje</button>
-        </form>
-    </div>
+<div>
+    <p>contact page</p>
 </div>
 @endsection
