@@ -1,36 +1,26 @@
-<!DOCTYPE html>
-<html lang="es">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>abaut</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
-</head>
-<body>
-    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
-        <div class="container">
-            <a class="navbar-brand" href="/home">Mi Proyecto</a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse" id="navbarNav">
-                <ul class="navbar-nav ms-auto">
-                    <li class="nav-item">
-                        <a class="nav-link" href="/home">Home</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link active" aria-current="page" href="/about">abaut</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="/contact">Contacto</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="/login">Login</a>
-                    </li>
-                </ul>
+@extends('layouts.app')
+
+@section('title', 'About - Mi Proyecto')
+
+@section('about-active', 'active')
+
+@section('content')
+<div class="row">
+    <div class="col-12">
+        <h1 class="display-4">Acerca de Nosotros</h1>
+        <p class="lead">Conoce más sobre nuestro proyecto y equipo.</p>
+        <hr class="my-4">
+        <p>About page content goes here.</p>
+        <div class="row">
+            <div class="col-md-6">
+                <h3>Nuestra Misión</h3>
+                <p>Desarrollar aplicaciones web modernas y eficientes utilizando las mejores tecnologías disponibles.</p>
+            </div>
+            <div class="col-md-6">
+                <h3>Nuestro Equipo</h3>
+                <p>Un equipo apasionado por la tecnología y el desarrollo de software.</p>
             </div>
         </div>
-    </nav>
-
-</body>
-</html>
+    </div>
+</div>
+@endsection
